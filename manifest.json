@@ -1,15 +1,15 @@
 {
   "format": 2,
-  "version": 202611270911,
+  "version": 202612061220,
   "minVersionCode": 1,
   "files": {
     "questions.qie": {
-      "sha256": "5721cc9be5a3308ccca4f0fe6c8f9385dcfd6142967ad1b8a5c69534b228a920",
-      "size": 156423
+      "sha256": "91d20d96604d73f02295578bcd63726cb48a707b228dab357a6488dc86f14420",
+      "size": 163750
     },
     "questions_en.qie": {
-      "sha256": "943ac77fae7b2a904bd8715ed1b1ab2ba0b78ca2c8c5687c5b11a2069f7f35b3",
-      "size": 143859
+      "sha256": "bc8272e2a026ba5c93fcc8dd7578f96cea5ed50552273468800db1ae22f0023e",
+      "size": 150463
     }
   },
   "images": {
@@ -52,6 +52,10 @@
     "clou_arpentage.jpg": {
       "sha256": "da532f001e114aab75422b85a20f4aa2d8900de87ee829dfd08e22bd686a5e5b",
       "size": 388937
+    },
+    "connecteur_iec_c13.jpg": {
+      "sha256": "ac1f935b09070caf976012887eccd6a40610e27cddd3a5e70ca9c5e724639b32",
+      "size": 36209
     },
     "echecs_espagnole.jpg": {
       "sha256": "2d39a1db69ada16a7ed5564a4ec6599ae11b9078c115f941becba754bd141335",
@@ -144,6 +148,10 @@
     "impression3d_reprap.jpg": {
       "sha256": "ba8b06f7b137c6570386ee27b515817e14245293436d8b6de984d1bd9c2f496e",
       "size": 70676
+    },
+    "isolateur_verre.jpg": {
+      "sha256": "8f5e1205d00d4628d0fff2adee7f6d054dd2dbf5704335758aad85d5be7927f7",
+      "size": 74746
     },
     "noeud_cabestan.jpg": {
       "sha256": "d17d79cf2501ccd138f80f209f7c48b214018dc8ccd0f00195360f2b2ff53d0c",
